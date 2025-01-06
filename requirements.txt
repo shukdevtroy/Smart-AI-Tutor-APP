@@ -1,0 +1,4 @@
+PyPDF2 
+openai==0.28
+faiss-cpu 
+scikit-learn
