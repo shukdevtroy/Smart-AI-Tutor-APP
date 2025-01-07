@@ -3,3 +3,4 @@ openai==0.28
 faiss-cpu 
 scikit-learn
 reportlab
+python-docx
