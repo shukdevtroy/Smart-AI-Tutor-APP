@@ -283,7 +283,7 @@ if openai_api_key:
         st.header("Mathematics Assistant")
 
         # Display image/logo in the "Mathematics Assistant" section (optional)
-        math_icon = Image.open("math_icon.png")  # Ensure the file is in the correct directory
+        math_icon = Image.open("math_icon.PNG")  # Ensure the file is in the correct directory
         st.image(math_icon, width=150)  # Adjust the size as per preference
 
         # User input for math questions
@@ -304,7 +304,7 @@ if openai_api_key:
         st.header("Biology Assistant")
 
         # Display image/logo in the "Biology Assistant" section (optional)
-        bio_icon = Image.open("bio_icon.png")  # Ensure the file is in the correct directory
+        bio_icon = Image.open("bio_icon.PNG")  # Ensure the file is in the correct directory
         st.image(bio_icon, width=150)  # Adjust the size as per preference
 
         # User input for biology questions
@@ -325,7 +325,7 @@ if openai_api_key:
         st.header("Chemistry Assistant")
 
         # Display image/logo in the "Chemistry Assistant" section (optional)
-        chem_icon = Image.open("chem_icon.png")  # Ensure the file is in the correct directory
+        chem_icon = Image.open("chem.PNG")  # Ensure the file is in the correct directory
         st.image(chem_icon, width=150)  # Adjust the size as per preference
 
         # User input for chemistry questions
@@ -346,7 +346,7 @@ if openai_api_key:
         st.header("Physics Assistant")
 
         # Display image/logo in the "Physics Assistant" section (optional)
-        phys_icon = Image.open("phys_icon.png")  # Ensure the file is in the correct directory
+        phys_icon = Image.open("physics_icon.PNG")  # Ensure the file is in the correct directory
         st.image(phys_icon, width=150)  # Adjust the size as per preference
 
         # User input for physics questions
