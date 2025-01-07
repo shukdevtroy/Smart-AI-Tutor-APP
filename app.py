@@ -219,6 +219,10 @@ if openai_api_key:
     elif mode == "AI Study Notes & Summaries":
         st.header("AI Study Notes & Summaries")
 
+        # Display image/logo in the "Course Query Assistant" section (optional)
+        aisum = Image.open("sum.png")  # Ensure the file is in the correct directory
+        st.image(aisum, width=150)  # Adjust the size as per preference
+
         # Upload course materials for summarization
         uploaded_files_for_summary = st.file_uploader("Upload Course Materials (PDFs) for Summarization", type=["pdf"], accept_multiple_files=True)
 
