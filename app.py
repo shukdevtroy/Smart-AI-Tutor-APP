@@ -81,7 +81,7 @@ if openai_api_key:
 
             # Get the GPT-4 response
             response = openai.ChatCompletion.create(
-                model="gpt-4",  # Update to GPT-4 (or your desired model)
+                model="gpt-4o-mini",  # Update to GPT-4 (or your desired model)
                 messages=[{"role": "user", "content": modified_prompt}]
             )
 
