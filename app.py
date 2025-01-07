@@ -96,8 +96,7 @@ if openai_api_key:
         "Mathematics Assistant",  # Added option for Math
         "Biology Assistant",      # Added option for Biology
         "Chemistry Assistant",    # Added option for Chemistry
-        "Physics Assistant",       # Added option for Physics
-        "Image Upload" # New model for image upload
+        "Physics Assistant"       # Added option for Physics
     ))
 
     if mode == "Course Query Assistant":
