@@ -147,7 +147,7 @@ if openai_api_key:
 
             # Get the GPT-3.5-turbo response
             response = openai.ChatCompletion.create(
-                model="gpt-3.5-turbo",
+                model="gpt-4o-mini",
                 messages=[{"role": "user", "content": modified_prompt}]
             )
 
