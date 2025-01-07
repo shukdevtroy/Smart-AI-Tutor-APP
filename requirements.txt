@@ -6,3 +6,4 @@ reportlab
 python-docx
 pyautogui
 pillow
+pytesseract
