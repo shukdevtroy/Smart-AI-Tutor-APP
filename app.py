@@ -64,7 +64,7 @@ from PIL import Image  # Required for local image files
 st.set_page_config(page_title="AI Assistance", page_icon=":robot:", layout="wide")
 
 # Display a logo or icon
-image = Image.open("path_to_your_image.png")  # Path to your image file
+image = Image.open("14313824.png")  # Path to your image file
 st.image(image, width=200)  # You can adjust the width as needed
 
 # Streamlit app starts here
