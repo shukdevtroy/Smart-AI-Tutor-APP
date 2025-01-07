@@ -154,7 +154,7 @@ if openai_api_key:
             st.write("### Intelligent Reply:")
             st.write(response_content)
 
-            # Generate HTML content
+            # Generate HTML content based on the exact response content
             html_content = generate_html(response_content)
 
             # Provide the download button for the HTML file
