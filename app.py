@@ -90,7 +90,7 @@ if openai_api_key:
         st.header("Course Query Assistant")
 
         # Display image/logo in the "Course Query Assistant" section (optional)
-        course_query_image = Image.open("course_query_logo.png")  # Ensure the file is in the correct directory
+        course_query_image = Image.open("Capture.PNG")  # Ensure the file is in the correct directory
         st.image(course_query_image, width=150)  # Adjust the size as per preference
 
         # Upload course materials
