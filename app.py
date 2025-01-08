@@ -100,6 +100,18 @@ if openai_api_key:
         "Voice Chat"
     ))
 
+    # Add Contact information in the sidebar
+    st.sidebar.markdown("""
+        ## Contact
+    
+        For any questions or issues, please contact:
+    
+        - **Email**: [shukdevdatta@gmail.com](mailto:shukdevdatta@gmail.com)
+        - **GitHub**: [Click here to access the Github Profile](https://github.com/shukdevtroy)
+        - **WhatsApp**: [Click here to chat](https://wa.me/+8801719296601)
+        - **HuggingFace Profile**: [Click here to access the HuggingFace Profile](https://huggingface.co/shukdevdatta123)
+    """)
+
     if mode == "Course Query Assistant":
         st.header("Course Query Assistant")
 
