@@ -402,6 +402,10 @@ if openai_api_key:
         # Display a description or instructions
         st.write("Click the button below to go to the Voice Chat.")
 
+        # Display image/logo in the "Physics Assistant" section (optional)
+        gif = Image.open("200w.gif")  # Ensure the file is in the correct directory
+        st.image(gif, width=150)  # Adjust the size as per preference
+
         # Button to navigate to the external voice chat link
         if st.button("Go to Voice Chat"):
             st.write("Redirecting to the voice chat...")  # You can customize this message
