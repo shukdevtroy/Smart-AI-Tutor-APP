@@ -96,7 +96,8 @@ if openai_api_key:
         "Mathematics Assistant",  # Added option for Math
         "Biology Assistant",      # Added option for Biology
         "Chemistry Assistant",    # Added option for Chemistry
-        "Physics Assistant"       # Added option for Physics
+        "Physics Assistant",       # Added option for Physics
+        "Voice Chat"
     ))
 
     if mode == "Course Query Assistant":
@@ -380,3 +381,15 @@ if openai_api_key:
                 )
                 answer = response['choices'][0]['message']['content']
                 st.write(f"### Answer: {answer}")
+
+    # **New Section: Voice Chat**
+    elif mode == "Voice Chat":
+        st.header("Voice Chat")
+
+        # Display a description or instructions
+        st.write("Click the button below to go to the Voice Chat.")
+
+        # Button to navigate to the external voice chat link
+        if st.button("Go to Voice Chat"):
+            st.write("Redirecting to the voice chat...")  # You can customize this message
+            st.markdown(f'<a href="https://shukdevdatta123-voicechat.hf.space" target="_blank">Go to Voice Chat</a>', unsafe_allow_html=True)
