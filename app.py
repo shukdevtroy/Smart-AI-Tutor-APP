@@ -98,7 +98,8 @@ if openai_api_key:
         "Biology Assistant",      # Added option for Biology
         "Chemistry Assistant",    # Added option for Chemistry
         "Physics Assistant",       # Added option for Physics
-        "Voice Chat"
+        "Voice Chat",
+        "Image Chat"
     ))
 
     # Add Contact information in the sidebar
@@ -418,7 +419,7 @@ if openai_api_key:
         imgc = Image.open("i.jpg")  # Ensure the file is in the correct directory
         st.image(imgc, width=150)  # Adjust the size as per preference
         
-        st.header("Voice Chat")
+        st.header("Image Chat")
 
         # Display a description or instructions
         st.write("Click the button below to go to the Voice Chat.")
