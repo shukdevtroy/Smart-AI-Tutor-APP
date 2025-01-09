@@ -436,4 +436,4 @@ if openai_api_key:
         # Button to navigate to the alternative app (alternative)
         if st.button("Go to Image Chat (Alternative App)"):
             st.write("Redirecting to the alternative image chat...")  # You can customize this message
-            st.markdown(f'<a href="https://alternativeimagechat.streamlit.app/" target="_blank">Go to Image Chat (Alternative App)</a>', unsafe_allow_html=True)
+            st.markdown(f'<a href="https://imagechat.onrender.com/" target="_blank">Go to Image Chat (Alternative App)</a>', unsafe_allow_html=True)
