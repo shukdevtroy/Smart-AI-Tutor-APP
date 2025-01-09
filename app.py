@@ -410,3 +410,24 @@ if openai_api_key:
         if st.button("Go to Voice Chat"):
             st.write("Redirecting to the voice chat...")  # You can customize this message
             st.markdown(f'<a href="https://shukdevdatta123-voicechat.hf.space" target="_blank">Go to Voice Chat</a>', unsafe_allow_html=True)
+
+    # **New Section: Image Chat**
+    elif mode == "Image Chat":
+
+        # Display image/logo in the "Physics Assistant" section (optional)
+        imgc = Image.open("i.jpg")  # Ensure the file is in the correct directory
+        st.image(imgc, width=150)  # Adjust the size as per preference
+        
+        st.header("Voice Chat")
+
+        # Display a description or instructions
+        st.write("Click the button below to go to the Voice Chat.")
+
+        # Display image/logo in the "Physics Assistant" section (optional)
+        gif = "200w.gif"  # Ensure the file is in the correct directory
+        st.image(gif,  use_column_width=100)  # Adjust the size as per preference
+
+        # Button to navigate to the external voice chat link
+        if st.button("Go to Image Chat"):
+            st.write("Redirecting to the image chat...")  # You can customize this message
+            st.markdown(f'<a href="https://imagechat2278.streamlit.app/" target="_blank">Go to Image Chat</a>', unsafe_allow_html=True)
