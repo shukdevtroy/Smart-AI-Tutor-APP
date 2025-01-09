@@ -422,7 +422,7 @@ if openai_api_key:
         st.header("Image Chat")
 
         # Display a description or instructions
-        st.write("Click the button below to go to the Voice Chat.")
+        st.write("Click the button below to go to the Image Chat.")
 
         # Display image/logo in the "Physics Assistant" section (optional)
         gif = "200w.gif"  # Ensure the file is in the correct directory
