@@ -405,7 +405,7 @@ if openai_api_key:
 
         # Display image/logo in the "Physics Assistant" section (optional)
         gif = "200w.gif"  # Ensure the file is in the correct directory
-        st.image(gif,  use_column_width=100)  # Adjust the size as per preference
+        st.image(gif,  use_column_width=50)  # Adjust the size as per preference
 
         # Button to navigate to the external voice chat link
         if st.button("Go to Voice Chat"):
@@ -426,9 +426,14 @@ if openai_api_key:
 
         # Display image/logo in the "Physics Assistant" section (optional)
         gif = "200w.gif"  # Ensure the file is in the correct directory
-        st.image(gif,  use_column_width=100)  # Adjust the size as per preference
+        st.image(gif,  use_container_width=50)  # Adjust the size as per preference
 
         # Button to navigate to the external voice chat link
         if st.button("Go to Image Chat"):
             st.write("Redirecting to the image chat...")  # You can customize this message
             st.markdown(f'<a href="https://imagechat2278.streamlit.app/" target="_blank">Go to Image Chat</a>', unsafe_allow_html=True)
+
+        # Button to navigate to the alternative app (alternative)
+        if st.button("Go to Image Chat (Alternative App)"):
+            st.write("Redirecting to the alternative image chat...")  # You can customize this message
+            st.markdown(f'<a href="https://alternativeimagechat.streamlit.app/" target="_blank">Go to Image Chat (Alternative App)</a>', unsafe_allow_html=True)
