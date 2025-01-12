@@ -406,7 +406,7 @@ if openai_api_key:
 
         # Display image/logo in the "Physics Assistant" section (optional)
         gif = "200w.gif"  # Ensure the file is in the correct directory
-        st.image(gif,  use_column_width=50)  # Adjust the size as per preference
+        st.image(gif,  use_container_width=50)  # Adjust the size as per preference
 
         # Button to navigate to the external voice chat link
         if st.button("Go to Voice Chat"):
@@ -446,9 +446,9 @@ if openai_api_key:
         # Display a description or instructions
         st.write("Click the button below to go to the English To Japanese Translator.")
 
-        # Display image/logo in the "Physics Assistant" section (optional)
+
         gif = "200w.gif"  # Ensure the file is in the correct directory
-        st.image(gif,  use_column_width=50)  # Adjust the size as per preference
+        st.image(gif,  use_container_width=150)  # Adjust the size as per preference
 
         # Button to navigate to the external voice chat link
         if st.button("Go to English To Japanese Translator"):
