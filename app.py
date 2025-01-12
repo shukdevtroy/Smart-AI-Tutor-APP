@@ -453,4 +453,4 @@ if openai_api_key:
         # Button to navigate to the external voice chat link
         if st.button("Go to English To Japanese Translator"):
             st.write("Redirecting to the English To Japanese Translator...")  # You can customize this message
-            st.markdown(f'<a href="https://shukdevdatta123-voicechat.hf.space" target="_blank">Go to Voice Chat</a>', unsafe_allow_html=True)
+            st.markdown(f'<a href="https://shukdevdatta123-engtojap-2-0.hf.space" target="_blank">Go to English To Japanese Translator</a>', unsafe_allow_html=True)
