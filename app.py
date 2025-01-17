@@ -100,7 +100,8 @@ if openai_api_key:
         "Physics Assistant",       # Added option for Physics
         "Voice Chat",
         "Image Chat",
-        "English To Japanese"
+        "English To Japanese",
+        "Text to Image Generator"
     ))
 
     # Add Contact information in the sidebar
@@ -439,7 +440,7 @@ if openai_api_key:
             st.write("Redirecting to the alternative image chat...")  # You can customize this message
             st.markdown(f'<a href="https://imagechat.onrender.com/" target="_blank">Go to Image Chat (Alternative App)</a>', unsafe_allow_html=True)
 
-    # **New Section: Voice Chat**
+    # **New Section: English To Japanese**
     elif mode == "English To Japanese":
         st.header("English To Japanese")
 
@@ -454,3 +455,20 @@ if openai_api_key:
         if st.button("Go to English To Japanese Translator"):
             st.write("Redirecting to the English To Japanese Translator...")  # You can customize this message
             st.markdown(f'<a href="https://shukdevdatta123-engtojap-2-0.hf.space" target="_blank">Go to English To Japanese Translator</a>', unsafe_allow_html=True)
+
+    # **New Section: Text to Image Generator**
+    elif mode == "Text to Image Generator":
+        st.header("Text to Image Generator")
+
+        # Display a description or instructions
+        st.write("Click the button below to go to the Text to Image Generator.")
+
+
+        gif = "200w.gif"  # Ensure the file is in the correct directory
+        st.image(gif,  use_container_width=150)  # Adjust the size as per preference
+
+        # Button to navigate to the external voice chat link
+        if st.button("Go to Text to Image Generator"):
+            st.write("Redirecting to the Text to Image Generator...")  # You can customize this message
+            st.markdown(f'<a href="https://shukdevdatta123-image-generator-dall-e3.hf.space" target="_blank">Go to Text to Image Generator</a>', unsafe_allow_html=True)
+            
