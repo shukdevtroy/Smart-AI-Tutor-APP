@@ -487,4 +487,4 @@ if openai_api_key:
         # Button to navigate to the external voice chat link
         if st.button("Go to Graph Tutorial"):
             st.write("Redirecting to Graph Tutorial...")  # You can customize this message
-            st.markdown(f'<a href="https://shukdevdatta123-networkx-tutorial.hf.space" target="_blank">Go to Text to Image Generator</a>', unsafe_allow_html=True)
+            st.markdown(f'<a href="https://shukdevdatta123-networkx-tutorial.hf.space" target="_blank">Go to Graph Tutorial</a>', unsafe_allow_html=True)
