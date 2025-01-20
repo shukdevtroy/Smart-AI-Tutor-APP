@@ -101,7 +101,8 @@ if openai_api_key:
         "Voice Chat",
         "Image Chat",
         "English To Japanese",
-        "Text to Image Generator"
+        "Text to Image Generator",
+        "Graph Tutorial"
     ))
 
     # Add Contact information in the sidebar
@@ -472,3 +473,18 @@ if openai_api_key:
             st.write("Redirecting to the Text to Image Generator...")  # You can customize this message
             st.markdown(f'<a href="https://shukdevdatta123-image-generator-dall-e3.hf.space" target="_blank">Go to Text to Image Generator</a>', unsafe_allow_html=True)
             
+    # **New Section: Graph Tutorial**
+    elif mode == "Graph Tutorial":
+        st.header("Graph Tutorial")
+
+        # Display a description or instructions
+        st.write("Click the button below to go to Graph Tutorial.")
+
+
+        gif = "200w.gif"  # Ensure the file is in the correct directory
+        st.image(gif,  use_container_width=150)  # Adjust the size as per preference
+
+        # Button to navigate to the external voice chat link
+        if st.button("Go to Graph Tutorial"):
+            st.write("Redirecting to Graph Tutorial...")  # You can customize this message
+            st.markdown(f'<a href="https://shukdevdatta123-networkx-tutorial.hf.space" target="_blank">Go to Text to Image Generator</a>', unsafe_allow_html=True)
