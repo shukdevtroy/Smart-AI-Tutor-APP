@@ -159,7 +159,11 @@ st.markdown("""
 # Add your app logic here...
 
 # Display the app header
-st.markdown("<h1 class='header'>AI Assistance</h1>", unsafe_allow_html=True)
+st.markdown("<h1 class='header'>Smart AI Tutor Assistance</h1>", unsafe_allow_html=True)
+
+# Display a logo or icon
+image = Image.open("14313824.png")  # Path to your image file
+st.image(image, width=200)  # You can adjust the width as needed
 
 # Input OpenAI API key
 openai_api_key = st.text_input("Enter your OpenAI API key:", type="password")
@@ -187,7 +191,17 @@ if openai_api_key:
         "Text-To-Diagram-Generator"
     ))
 
-    # Main app content here...
+    # Add Contact information in the sidebar
+    st.sidebar.markdown("""
+        ## Contact
+    
+        For any questions or issues, please contact:
+    
+        - **Email**: [shukdevdatta@gmail.com](mailto:shukdevdatta@gmail.com)
+        - **GitHub**: [Click here to access the Github Profile](https://github.com/shukdevtroy)
+        - **WhatsApp**: [Click here to chat](https://wa.me/+8801719296601)
+        - **HuggingFace Profile**: [Click here to access the HuggingFace Profile](https://huggingface.co/shukdevdatta123)
+    """)
 
     if mode == "Course Query Assistant":
         st.header("Course Query Assistant")
