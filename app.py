@@ -102,7 +102,8 @@ if openai_api_key:
         "Image Chat",
         "English To Japanese",
         "Text to Image Generator",
-        "Graph Tutorial"
+        "Graph Tutorial",
+        "Text-To-Diagram-Generator"
     ))
 
     # Add Contact information in the sidebar
