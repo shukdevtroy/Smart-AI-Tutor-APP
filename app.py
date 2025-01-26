@@ -488,3 +488,19 @@ if openai_api_key:
         if st.button("Go to Graph Tutorial"):
             st.write("Redirecting to Graph Tutorial...")  # You can customize this message
             st.markdown(f'<a href="https://shukdevdatta123-networkx-tutorial.hf.space" target="_blank">Go to Graph Tutorial</a>', unsafe_allow_html=True)
+
+    # **New Section: Text-To-Diagram-Generator**
+    elif mode == "Text-To-Diagram-Generator":
+        st.header("Text-To-Diagram-Generator")
+
+        # Display a description or instructions
+        st.write("Click the button below to go to Text-To-Diagram-Generator.")
+
+
+        gif = "200w.gif"  # Ensure the file is in the correct directory
+        st.image(gif,  use_container_width=150)  # Adjust the size as per preference
+
+        # Button to navigate to the external voice chat link
+        if st.button("Go to Text-To-Diagram-Generator"):
+            st.write("Redirecting to Text-To-Diagram-Generator...")  # You can customize this message
+            st.markdown(f'<a href="https://shukdevdatta123-text-2-diagram.hf.space" target="_blank">Go to Text-To-Diagram-Generator</a>', unsafe_allow_html=True)
