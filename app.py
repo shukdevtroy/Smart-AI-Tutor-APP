@@ -517,12 +517,12 @@ if openai_api_key:
 
     # **New Section: Image Chat**
     elif mode == "Image Chat":
+        
+        st.header("Image Chat")
 
         # Display image/logo in the "Physics Assistant" section (optional)
         imgc = Image.open("i.jpg")  # Ensure the file is in the correct directory
         st.image(imgc, width=150)  # Adjust the size as per preference
-        
-        st.header("Image Chat")
 
         # Display a description or instructions
         st.write("Click the button below to go to the Image Chat.")
