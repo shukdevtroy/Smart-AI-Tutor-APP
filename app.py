@@ -156,14 +156,21 @@ st.markdown("""
     </script>
 """, unsafe_allow_html=True)
 
-# Add your app logic here...
-
 # Display the app header
 st.markdown("<h1 class='header'>Smart AI Tutor Assistance</h1>", unsafe_allow_html=True)
 
-# Display a logo or icon
-image = Image.open("14313824.png")  # Path to your image file
-st.image(image, width=200)  # You can adjust the width as needed
+# Load the image
+image = Image.open("14313824.png")
+
+# Center-align the image using custom HTML
+st.markdown(
+    """
+    <div style="display: flex; justify-content: center;">
+        <img src="data:image/png;base64,{}" width="200">
+    </div>
+    """.format(image_to_base64(image)),
+    unsafe_allow_html=True
+)
 
 # Input OpenAI API key
 openai_api_key = st.text_input("Enter your OpenAI API key:", type="password")
