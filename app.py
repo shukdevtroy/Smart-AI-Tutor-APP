@@ -203,7 +203,9 @@ if openai_api_key:
         "English To Japanese",
         "Text to Image Generator",
         "Graph Tutorial",
-        "Text-To-Diagram-Generator"
+        "Text-To-Diagram-Generator",
+        "Multi Modal Omni Chatbot",
+        "GPT-4.5 Preview Chatbot"
     ))
 
     # Add Contact information in the sidebar
@@ -604,3 +606,35 @@ if openai_api_key:
         if st.button("Go to Text-To-Diagram-Generator"):
             st.write("Redirecting to Text-To-Diagram-Generator...")  # You can customize this message
             st.markdown(f'<a href="https://shukdevdatta123-text-2-diagram.hf.space" target="_blank">Go to Text-To-Diagram-Generator</a>', unsafe_allow_html=True)
+
+    # **New Section: Text-To-Diagram-Generator**
+    elif mode == "Multi Modal Omni Chatbot":
+        st.header("Multi Modal Omni Chatbot")
+
+        # Display a description or instructions
+        st.write("Click the button below to go to Multi Modal Omni Chatbot.")
+
+
+        gif = "200w.gif"  # Ensure the file is in the correct directory
+        st.image(gif,  use_container_width=150)  # Adjust the size as per preference
+
+        # Button to navigate to the external voice chat link
+        if st.button("Go to Multi Modal Omni Chatbot"):
+            st.write("Redirecting to Multi Modal Omni Chatbot...")  # You can customize this message
+            st.markdown(f'<a href="https://shukdevdatta123-multi-modal-o1-chatbot.hf.space" target="_blank">Go to Multi Modal Omni Chatbot</a>', unsafe_allow_html=True)
+
+    # **New Section: Text-To-Diagram-Generator**
+    elif mode == "GPT-4.5 Preview Chatbot":
+        st.header("GPT-4.5 Preview Chatbot")
+
+        # Display a description or instructions
+        st.write("Click the button below to go to Multi Modal Omni Chatbot.")
+
+
+        gif = "200w.gif"  # Ensure the file is in the correct directory
+        st.image(gif,  use_container_width=150)  # Adjust the size as per preference
+
+        # Button to navigate to the external voice chat link
+        if st.button("Go to GPT-4.5 Preview Chatbot"):
+            st.write("Redirecting to GPT-4.5 Preview Chatbot...")  # You can customize this message
+            st.markdown(f'<a href="https://shukdevdatta123-gpt-4-5-multimodal-chatbot.hf.space" target="_blank">Go to GPT-4.5 Preview Chatbot</a>', unsafe_allow_html=True)
